@@ -1,0 +1,13 @@
+{
+  "name": "kral-101-okey-server",
+  "version": "1.0.0",
+  "description": "KRAL 101 OKEY Online Game Server",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "socket.io": "^4.8.1"
+  }
+}
